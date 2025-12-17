@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>PhoneShop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h1>📱 PhoneShop</h1>
+    <nav>
+        <a href="#home">Accueil</a>
+        <a href="#products">Produits</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+        <span class="cart-icon">🛒 <span id="cart-count">0</span></span>
+    </nav>
+</header>
+
+<!-- ACCUEIL -->
+<section id="home" class="home">
+    <h2>Bienvenue sur PhoneShop</h2>
+    <p>Votre boutique en ligne de téléphones modernes et performants</p>
+    <button onclick="scrollToProducts()">Voir les produits</button>
+</section>
+
+<!-- PRODUITS -->
+<section id="products" class="products">
+    <h2>Nos Téléphones</h2>
+
+    <div class="product-list">
+        <div class="product">
+            <img src="iphone 13.JPG">
+            <h3>iPhone 13</h3>
+            <p>650 000 FCFA</p>
+            <button onclick="addToCart('iPhone 13', 650000)">Ajouter</button>
+        </div>
+
+        <div class="product">
+            <img src="samsung s22.JPG">
+            <h3>Samsung S22</h3>
+            <p>550 000 FCFA</p>
+            <button onclick="addToCart('Samsung S22', 550000)">Ajouter</button>
+        </div>
+
+        <div class="product">
+            <img src="camon20.JPG">
+            <h3>Tecno Camon 20</h3>
+            <p>180 000 FCFA</p>
+            <button onclick="addToCart('Tecno Camon 20', 180000)">Ajouter</button>
+        </div>
+    </div>
+</section>
+
+<!-- PANIER -->
+<section class="cart">
+    <h2>🛒 Panier</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total : <span id="total">0</span> FCFA</h3>
+</section>
+
+<!-- A PROPOS -->
+<section id="about" class="about">
+    <h2>À propos</h2>
+    <p>
+        PhoneShop est une plateforme de vente de téléphones en ligne.
+        Nous proposons des smartphones de qualité à des prix accessibles.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 PhoneShop - Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
